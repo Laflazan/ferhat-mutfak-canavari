@@ -25,7 +25,9 @@ cd ferhat-mutfak-canavari
 python -m http.server 8000
 Oyunu localhost üzerinde aç. Windows’ta Python komutu tanınmazsa py -m http.server 8000 komutunu dene. VS Code kullanıyorsan index.html dosyasını Live Server ile de açabilirsin.
 📱 Netlify ve QR kod
-Netlify’da GitHub deposunu içe aktar. index.html depo kökündeyse derleme komutunu boş bırak ve yayın dizinini . olarak ayarla.
+Netlify’da GitHub deposunu içe aktar ve üretim dalı olarak `main` seç. Proje kökündeki `netlify.toml`, derleme komutunu `npm run build`, yayın dizinini `dist`, Node sürümünü `24.x` ve npm sürümünü `11.21.3` olarak ayarlar. Base directory proje kökü olmalı (boş bırakılabilir).
+
+`npm error Invalid Version:` hatasının nedeni, düzeltilen kilit dosyası ve önbelleği temizleyerek yeniden dağıtım adımları [Netlify kurulum raporunda](./docs/NETLIFY.md) açıklanır.
 
 Yayın tamamlandığında sitenin ana HTTPS adresini telefonda açıp bir vardiya oyna. QR kodu bu kalıcı adresle oluştur. Adres aynı kaldıkça oyunu güncellediğinde basılı QR kodu da çalışmaya devam eder.
 
