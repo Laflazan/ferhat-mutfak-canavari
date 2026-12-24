@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#123a34">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Ferhat: Mutfak Canavarı</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="game-frame" id="app" aria-busy="true">
+  <section class="splash" id="splash" role="status" aria-label="MADE BY MsF">
+    <div class="splash-brand"><small>MADE BY</small><strong>MsF</strong></div>
+  </section>
+  <section class="screen home" id="home" hidden>
+    <div class="aurora"></div>
+    <div class="snow" aria-hidden="true"></div>
+    <header class="home-top">
+      <div class="edition"><span>✦</span> YILBAŞI ÖZEL · 2027</div>
+      <button class="icon-btn sound-toggle" aria-label="Sesi kapat" title="Ses"><span data-sound>♪</span></button>
+    </header>
+    <div class="home-content">
+      <div class="title-block">
+        <div class="eyebrow">FERHAT <span>✴</span> ABİ</div>
+        <h1>MUTFAK<br><em>CANAVARI</em></h1>
+        <div class="title-accent"><i></i><span>YILIN SON SATIŞI</span><i></i></div>
+      </div>
+      <div class="character-stage">
+        <div class="character-halo"></div>
+        <div class="floor"></div>
+        <div class="speech">Bol satışlar! <span>✦</span></div>
+        <div class="character-fallback">F</div>
+        <img id="character" src="assets/ferhat.png" alt="Gülümseyerek el sallayan Ferhat Abi">
+        <div class="spark s1">✦</div><div class="spark s2">✧</div><div class="spark s3">✦</div>
+        <div class="mini-catalog card-left"><img src="assets/products/catalog-4-0.png" alt=""></div>
+        <div class="mini-catalog card-right"><img src="assets/products/catalog-1-0.png" alt=""></div>
+      </div>
+      <div class="home-bottom">
+        <div class="record-strip"><div class="trophy">♛</div><div><small>BYRMPŞA CİRO</small><strong id="home-target">₺0</strong></div><div class="record-best"><small>REKOR</small><b id="home-best">₺0</b></div></div>
+        <button class="primary" id="start" disabled><span id="start-label">HAZIRLANIYOR…</span><span class="play-arrow">▶</span></button>
+        <p class="asset-status" id="asset-status" role="status">Ürünler hazırlanıyor…</p>
+        <button class="text-btn" id="retry-assets" hidden>Yeniden dene</button>
+        <button class="text-btn" id="show-help">Nasıl oynanır? <span>ⓘ</span></button>
+        <p class="gift-note">Ferhat Abi'ye, bol satışlı bir 2027 dileğiyle.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen play" id="play" hidden>
+    <div class="play-background" aria-hidden="true"></div>
+    <header class="hud">
+      <div class="hud-top"><span class="live"><i></i> SATIŞTA <span class="combo-badge" id="combo-chain" hidden>0 COMBO</span></span><div class="hud-actions">
+        <button class="icon-btn sound-toggle" aria-label="Sesi kapat" title="Ses"><span data-sound>♪</span></button>
+        <button class="icon-btn" id="pause" aria-label="Duraklat" title="Duraklat">Ⅱ</button>
+      </div></div>
+      <div class="hud-values"><div><small>GÜNCEL CİRO</small><strong id="score">₺1.000</strong></div><div class="target"><small>BYRMPŞA CİRO</small><b id="target">₺0</b><span id="target-status">Geçmeye çalış!</span></div></div>
+      <div class="target-track"><i id="target-fill"></i></div>
+    </header>
+    <div id="arena" class="arena">
+      <canvas id="game" aria-label="Eşyaların havaya fırlatıldığı oyun alanı. Parmağını sürükleyerek mutfak ürünlerini kes."></canvas>
+      <div class="arena-mark" aria-hidden="true">MUTFAK<br>CANAVARI <span>✦</span></div>
+      <div class="game-message" id="game-message" hidden></div>
+      <div class="countdown" id="countdown" hidden></div>
+      <div class="toast" id="toast" hidden></div>
+      <div class="ferhat-cheer" id="ferhat-cheer" hidden>
+        <div class="cheer-copy"><small id="cheer-count">5 COMBO!</small><strong id="cheer-line">Aferin! Böyle devam, bol satışlar!</strong></div>
+        <img src="assets/ferhat.png" alt="" draggable="false">
+      </div>
+    </div>
+    <footer class="play-footer">
+      <div><span class="positive-dot"></span> Mutfak <b>+</b></div><div><span class="negative-dot"></span> Diğer ürünler <b>−</b></div>
+      <div class="level-label" id="level">VARDİYA 1</div>
+    </footer>
+  </section>
+  <section class="modal-wrap" id="modal" hidden>
+    <div class="modal" id="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title"></div>
+  </section>
+  <div class="sr-only" id="announce" aria-live="polite"></div>
+</main>
+<noscript><p class="no-script">Ferhat: Mutfak Canavarı'nı oynamak için JavaScript'i etkinleştir.</p></noscript>
+<script src="catalog.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

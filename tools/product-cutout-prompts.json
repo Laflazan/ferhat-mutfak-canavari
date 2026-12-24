@@ -1,0 +1,107 @@
+{
+  "tool": "image_gen.imagegen",
+  "mode": "built-in edit",
+  "transparent_background": true,
+  "prompts": {
+    "first_sheet": "Use case: background-extraction. Image 1 is the EDIT TARGET: an existing four-chair furniture catalog sheet for an arcade game. Remove ONLY the white page background, the horizontal page line, all product names at the bottom, and all pink promotional labels and their text. Output a real RGBA transparent PNG sprite sheet, with genuinely transparent empty space including all spaces between chair legs and backrest slats/perforations. Preserve all four original chairs in their original left-to-right order, their exact distinctive designs, colors, materials, perspective, full legs and fine edges. Do not redesign, replace, simplify, repaint or invent furniture. Preserve the white chair's white surfaces as opaque; do not erase them along with the white background. Keep the four chairs separate in four equal-width columns on ONE horizontal row with clear transparent gaps. Each chair fully inside its own column, centered horizontally; no clipping or overlap. Keep the source's wide landscape composition. No product names, typography, badges, prices, numbers, labels, outlines, cards, frames, floor, backdrop, watermark, or drawn checkerboard. Transparent background only. This is a faithful product cutout, not a new illustration.",
+    "remaining_sheets": "Use case: background-extraction. Image 1 is the EDIT TARGET: an existing four-product furniture catalog sheet for a mobile arcade game. Remove ONLY the white page background, any horizontal page line or UI fragment, ALL product names and other text at the bottom, and ALL promotional labels/badges and their text. Output a real RGBA transparent PNG sprite sheet, genuinely transparent everywhere outside the four furniture silhouettes including all holes between their legs, rails, slats and supports. Preserve all FOUR original furniture products, their original left-to-right order, distinctive designs, exact colors, materials, perspective, complete legs and fine edges. Do not redesign, replace, stylize, simplify or invent furniture. White-painted surfaces must remain opaque white; do not erase pale products along with the background. Keep the four products separate in four equal-width columns on ONE horizontal row with clear transparent gaps; every product fully inside its own column and centered horizontally, no clipping or overlap. Preserve wide landscape composition. No product names, typography, badges, prices, labels, outlines, cards, frames, floor, backdrop, watermark, drawn checkerboard or visible outer halos. Only faithful furniture cutouts on actual transparency."
+  },
+  "assets": [
+    {
+      "original": "assets/catalog-0.png",
+      "generated": "C:\\Users\\Msf\\.codex\\generated_images\\01a29ff2-35b3-77e2-8d59-0fd8143033f6\\exec-14079d33-407b-4380-ba6f-ac4efa087002.png",
+      "sheet": "assets/products/sheets/catalog-0.png",
+      "products": [
+        "assets/products/catalog-0-0.png",
+        "assets/products/catalog-0-1.png",
+        "assets/products/catalog-0-2.png",
+        "assets/products/catalog-0-3.png"
+      ],
+      "prompt": "first_sheet"
+    },
+    {
+      "original": "assets/catalog-1.webp",
+      "generated": "C:\\Users\\Msf\\.codex\\generated_images\\01a29ff2-35b3-77e2-8d59-0fd8143033f6\\exec-1b0d709a-42a6-4d83-a0a9-f6c44b87d6f6.png",
+      "sheet": "assets/products/sheets/catalog-1.png",
+      "products": [
+        "assets/products/catalog-1-0.png",
+        "assets/products/catalog-1-1.png",
+        "assets/products/catalog-1-2.png",
+        "assets/products/catalog-1-3.png"
+      ],
+      "prompt": "remaining_sheets"
+    },
+    {
+      "original": "assets/catalog-2.webp",
+      "generated": "C:\\Users\\Msf\\.codex\\generated_images\\01a29ff2-35b3-77e2-8d59-0fd8143033f6\\exec-5fc625d8-cec8-450d-bad3-ab3751b68211.png",
+      "sheet": "assets/products/sheets/catalog-2.png",
+      "products": [
+        "assets/products/catalog-2-0.png",
+        "assets/products/catalog-2-1.png",
+        "assets/products/catalog-2-2.png",
+        "assets/products/catalog-2-3.png"
+      ],
+      "prompt": "remaining_sheets"
+    },
+    {
+      "original": "assets/catalog-3.webp",
+      "generated": "C:\\Users\\Msf\\.codex\\generated_images\\01a29ff2-35b3-77e2-8d59-0fd8143033f6\\exec-6cef21cb-7664-467a-97bf-ff0a562082c0.png",
+      "sheet": "assets/products/sheets/catalog-3.png",
+      "products": [
+        "assets/products/catalog-3-0.png",
+        "assets/products/catalog-3-1.png",
+        "assets/products/catalog-3-2.png",
+        "assets/products/catalog-3-3.png"
+      ],
+      "prompt": "remaining_sheets"
+    },
+    {
+      "original": "assets/catalog-4.webp",
+      "generated": "C:\\Users\\Msf\\.codex\\generated_images\\01a29ff2-35b3-77e2-8d59-0fd8143033f6\\exec-c3cb0395-d03b-4566-b289-e544f2aac404.png",
+      "sheet": "assets/products/sheets/catalog-4.png",
+      "products": [
+        "assets/products/catalog-4-0.png",
+        "assets/products/catalog-4-1.png",
+        "assets/products/catalog-4-2.png",
+        "assets/products/catalog-4-3.png"
+      ],
+      "prompt": "remaining_sheets"
+    },
+    {
+      "original": "assets/catalog-5.webp",
+      "generated": "C:\\Users\\Msf\\.codex\\generated_images\\01a29ff2-35b3-77e2-8d59-0fd8143033f6\\exec-8ceb64d9-a597-4e8f-8f06-1fab6668bf9a.png",
+      "sheet": "assets/products/sheets/catalog-5.png",
+      "products": [
+        "assets/products/catalog-5-0.png",
+        "assets/products/catalog-5-1.png",
+        "assets/products/catalog-5-2.png",
+        "assets/products/catalog-5-3.png"
+      ],
+      "prompt": "remaining_sheets"
+    },
+    {
+      "original": "assets/catalog-6.webp",
+      "generated": "C:\\Users\\Msf\\.codex\\generated_images\\01a29ff2-35b3-77e2-8d59-0fd8143033f6\\exec-acc32810-b634-4db5-aced-d000d4090b57.png",
+      "sheet": "assets/products/sheets/catalog-6.png",
+      "products": [
+        "assets/products/catalog-6-0.png",
+        "assets/products/catalog-6-1.png",
+        "assets/products/catalog-6-2.png",
+        "assets/products/catalog-6-3.png"
+      ],
+      "prompt": "remaining_sheets"
+    },
+    {
+      "original": "assets/catalog-7.webp",
+      "generated": "C:\\Users\\Msf\\.codex\\generated_images\\01a29ff2-35b3-77e2-8d59-0fd8143033f6\\exec-658ce364-8579-4315-8607-1c5b6c11d856.png",
+      "sheet": "assets/products/sheets/catalog-7.png",
+      "products": [
+        "assets/products/catalog-7-0.png",
+        "assets/products/catalog-7-1.png",
+        "assets/products/catalog-7-2.png",
+        "assets/products/catalog-7-3.png"
+      ],
+      "prompt": "remaining_sheets"
+    }
+  ]
+}

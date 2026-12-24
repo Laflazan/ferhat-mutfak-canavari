@@ -1,0 +1,9 @@
+node_modules/
+test-results/
+.sound-state/
+dist/
+release/
+/mutfak-canavari-v1.zip
+.env
+.env.*
+!.env.example
